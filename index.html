@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rangapravesam</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page-entrance"></div>
+
+  <div id="loader" class="loader" aria-hidden="true">
+    <div class="loader-inner">
+      <div class="mandala-spinner"></div>
+      <p>Preparing the sacred stage...</p>
+    </div>
+  </div>
+
+  <div class="bg-parallax" aria-hidden="true"></div>
+  <canvas id="particles-canvas" aria-hidden="true"></canvas>
+  <div class="smoke-layer" aria-hidden="true"></div>
+  <div class="side-mandala side-mandala-left" aria-hidden="true"></div>
+  <div class="side-mandala side-mandala-right" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <nav class="nav-wrap">
+      <a class="brand" href="#hero">Rangapravesam</a>
+      <button id="menu-toggle" class="menu-toggle" aria-label="Toggle navigation">☰</button>
+      <ul id="nav-list" class="nav-list">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#guru">Guru</a></li>
+        <li><a href="#chief-guests">Chief Guests</a></li>
+        <li><a href="#performers">Performers</a></li>
+        <li><a href="#details">Details</a></li>
+        <!-- <li><a href="#about">About</a></li> -->
+        <!-- <li><a href="#blessings">Blessings</a></li> -->
+        <!-- <li><a href="#rsvp">RSVP</a></li> -->
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="hero" class="hero section">
+      <div class="rangoli-border top"></div>
+      <div class="hero-content reveal slide-up">
+         <p>Shri Gurubhyo Namaha</p>
+        <p class="subtitle">An Evening of Bhakti, Grace, and Divine Rhythm</p>
+       
+        <h1  class="hero-title">Rangapravesam</h1>
+        <p class="hero-text">
+          Shishya of “Natya Aacharya”  
+Guru Smt. Sarranyaa Sai Prashanth
+Founder & Artistic Director, Sarranyaa’s Nrithya Vidhyalaya
+        </p>
+        <!-- <a href="#rsvp" class="btn-gold">Reserve Your Presence</a> -->
+      </div>
+      <div class="hero-diya-wrap" aria-hidden="true">
+        <div class="diya"></div>
+        <div class="diya-glow"></div>
+      </div>
+      <div class="rangoli-border bottom"></div>
+    </section>
+
+    <section id="guru" class="section guru">
+      <div class="section-heading reveal fade-in">
+        <h2>Guru Vandana</h2>
+        <p>Salutations to the guiding light behind this journey.</p>
+      </div>
+      <article class="guru-card reveal slide-up">
+        <span class="guru-honor" aria-hidden="true"></span>
+        <div class="guru-photo-wrap">
+          <div class="guru-photo-inner img-placeholder guru-placeholder">
+            <img src="assets/guru-photo.png" alt="Photo of Guru" class="guru-photo" />
+          </div>
+        </div>
+        <h3 class="guru-name">”Natya Aacharya” Smt. Sarranyaa Sai
+Prashanth</h3>
+        <p class="guru-title">Guru/Sarranyaa's Nrithya Vidhyalaya</p>
+        <p class="guru-bio profile-text collapsed">
+         "Natya Aacharya” Smt. Sarranyaa Sai
+Prashanth”
+is a renowned Bharatanatyam exponent, choreographer,
+media personality, and dedicated Guru. She is one of the
+foremost disciples of Kalaimamani Smt. Ranganayaki
+Jayaraman and has mesmerized audiences across India
+and abroad with her exceptional performances.
+In recognition of her artistic excellence and service to
+the field of classical dance, she has been conferred with
+numerous prestigious titles including: Natya Aacharya,
+Natya Thilakam, Natya Kalai Sigaram, Natya Mayuri,
+Adal Kalai Arasi, Sadhir Mamani, Natya Tharagai,
+Natya Sironmani, Dhivya Desa Nrithya Kala Bhushan,
+Nrithyaa Kalanidhi, Naatya Sivoham, Nritya Sundari,
+and many more.
+Honorable former Governor of Tamil Nadu, 
+global achievements.
+She is a recipient of the Best Service Award from the
+Academically accomplished, she holds postgraduate degrees in Journalism
+& Mass Communication, Human Resource Management, and a Master’s
+degree in Bharatanatyam. She has also made a strong presence in the
+Dr. K. Rosaiah, for her service to society. She has also
+had the distinguished honor of hosting programs in the
+presence of esteemed Governors.
+television industry as a popular anchor for over 26 years and has featured
+in the iconic “Vande Mataram” album by A.R. Rahman. In addition, she
+has contributed voice-overs for international productions including Walt
+Disney features. A three-time Guinness World Record holder with notabl
+        </p>
+        <button class="read-more-btn" type="button" aria-expanded="false">More</button>
+      </article>
+    </section>
+
+    <section id="chief-guests" class="section chief-guests">
+      <div class="section-heading reveal fade-in">
+        <h2>Chief Guests</h2>
+        <p>Joining us with their gracious presence.</p>
+      </div>
+      <div class="chief-guests-grid">
+        <article class="chief-guest-card reveal slide-up">
+          <div class="chief-guest-frame">
+            <div class="img-placeholder chief-guest-placeholder">
+            <img src="assets/chiefguest-1.png" alt="Photo of Chief Guest 1" class="chief-guest-photo chief-guest-photo-1" />
+            </div>
+          </div>
+          <h3>DR.G.DHANASUNDARI</h3>
+          <!-- <p class="chief-guest-role">Title / Role</p> -->
+          <p class="chief-guest-note profile-text collapsed">DR. G. Dhanasundari
+is a distinguished Bharatanatyam exponent,
+educator, and Head of the Department of
+Bharatanatyam at the Tamil Nadu Government
+Music College, Chennai. With over 25 years of
+experience, she is also a member of the curriculum
+committee at Tamil Nadu Dr. J. Jayalalithaa Music
+& Fine Arts University.
+A disciple of Guru Tmt. Rajalakshmi Amma and
+Kalaimamani Tmt. Indira Rajan, she has been
+honored with the title “Kasthuri Thilaga Niruthiya
+Saraswathi.” 
+She is a recipient of the prestigious Kalai Maamani Award (2023) and has
+achieved a remarkable world record by training 75 dancers to create a 133
+foot image of Thiruvalluvar.
+Her students have performed at prestigious platforms including Republic
+Day Parade 2023, Chidambaram Natyanjali, and the Mahabalipuram
+Dance Festival. A dedicated guru, she has trained over 500 students
+worldwide and continues to inspire aspiring dancers.
+She holds a Doctorate in Bharatanatyam from Tamil University and a
+Master’s degree from Kalai Kaviri College of Fine Arts and Bharathidasan
+University</p>
+          <button class="read-more-btn" type="button" aria-expanded="false">More</button>
+        </article>
+        <article class="chief-guest-card reveal slide-up">
+          <div class="chief-guest-frame">
+            <div class="img-placeholder chief-guest-placeholder">
+              <img src="assets/chiefguest-2.png" alt="Photo of Chief Guest 2" class="chief-guest-photo chief-guest-photo-2" />
+            </div>
+          </div>
+          <h3>SMT. SATHYA CHANDRASEKAR</h3>
+          <!-- <p class="chief-guest-role">Title / Role</p> -->
+          <p class="chief-guest-note profile-text collapsed">SMT. Sathya Chandrasekar,
+the Artistic Director of Nritta Abhinaya, is a
+distinguished 
+Bharatanatyam teacher and
+choreographer, trained under the renowed
+Sangeet Natak Akademi Awardee Guru Smt.
+Ranganayaki Jayaraman. A senior disciple, she
+performed her arangetram at the age of ten and
+has since performed at numerous sabhas and
+temples in India and abroad, including the USA,
+Canada, Colombo, Muscat, and Dubai.
+She has been part of several renowned dance dramas and has performed
+in prestigious organizations such as Tamil Isai Sangams and leading
+cultural institutions. She has also featured in Doordarshan programs. 
+In recognition of her contributions to the field of dance, she has been
+conferred titles including Swarna Nrithya, Nrithya Kalanidhi, Navarasa
+Nayaki, Nattiya Thilakam, Nattiya Acharya, and Nattiya Kalai Vibushan.
+With over 23 years of teaching experience, she has trained more than 500
+students. Her students have performed at prominent venues including
+Kapaleeswarar Temple, Tiruvannamalai Temple, and leading sabhas in
+Chennai. She continues to inspire young dancers through dedicated teaching
+and choreography.
+</p>
+          <button class="read-more-btn" type="button" aria-expanded="false">More</button>
+        </article>
+      </div>
+    </section>
+
+    <section id="performers" class="section performers">
+      <div class="section-heading reveal fade-in">
+        <h2>Featured Performers</h2>
+        <p>Where abhinaya, rhythm, and spirit unite.</p>
+      </div>
+      <div class="performer-grid">
+        <article class="performer-card reveal slide-up">
+          <div class="performer-frame">
+            <div class="img-placeholder performer-placeholder">
+              <img src="assets/keshi-removebg-preview.png" alt="Photo of Keshika" class="performer-photo performer-photo-keshika" />
+            </div>
+          </div>
+          <h1>Nritya Sudaroli S. Keshika</h1>
+          <p class="profile-text collapsed">Nritya Sudaroli S. Keshika, elder daughter of Shri G. Saravanan and Smt. C.
+M. Suganya, is a 13-year-old student of Grade IX
+at DAV School, Adambakkam, Chennai. A
+passionate Bharatanatyam dancer, she is also
+interested in basketball, gardening, cooking,
+singing, painting, and drawing.
+She began her training at the age of six under the
+guidance of Guru Smt. Sarranyaa Sai Prashanth
+She has been conferred the title Nrithya
+Sudaroli by her Guru, and the titles Nrithya
+Kala Sree (2024) and Nrithya Kala Mani (2025)
+by Chennaiyil Divyadesam.
+She has performed at prestigious temples under her
+Guru's guidance including:
+• Tiruchendur Murgan Temple
+• Kundran Kumaran Murgan Koil
+• Tiruvannamalai Arunachaleswarar
+• Srivilliputhur Andal Temple
+• Tirumala Tirupati Devasthanam
+• Chidambaram Sri Natarajar 
+• Kanchipuram Adi Kamatchi
+• Rathnagiri BalaMurugan Temple
+• Pallikondeswarar Surutapalli
+Puthiya Thalamurai & Puthiya Yugam.
+• Thanjai Periya Koil
+• ISKCON Temple ECT
+• Sirvuvapuri Murugan Temple
+• Vadivudai Amman Temple
+• Marundeeswarar Temple 
+• Rajarajeswari Temple
+• Pandurangan Temple
+• Bhvaneswari Amman Temple
+• Muthumariamman Temple
+She has also performed at Navaratri & Margazhi festivals, “Arulalargal 1000– Book Launch Ceremony” at Kalaivanar Arangam, sabhas like R.R. Sabha
+& Thematic ballet in Mylapore Fine Arts, and appeared on television
+She has participated in Guinness and Limca record events, performed at
+Tamil Nadu Open University, secured First Prize in a National Online
+Dance Competition conducted by ART OF INDIA, and is pursuing Grade
+VIII Bharatanatyam from Annamalai University.
+We solicit your gracious presence to bless the young artiste.
+</p>
+          <button class="read-more-btn" type="button" aria-expanded="false">More</button>
+        </article>
+        <article class="performer-card reveal slide-up">
+          <div class="performer-frame">
+            <div class="img-placeholder performer-placeholder">
+              <img src="assets/tanshi-removebg-preview.png" alt="Photo of Tanishka" class="performer-photo performer-photo-tanishka" />
+            </div>
+          </div>
+          <h1>Nritya Sudaroli S. Tanishka</h1>
+          <p class="profile-text collapsed">Nritya Sudaroli S. Tanishka, 
+younger daughter of Shri G. Saravanan and Smt. C. M.
+Suganya, is an 11-year-old student of Grade VII at
+DAV School, Adambakkam, Chennai.
+A cheerful and talented young artiste, she has a keen
+interest in singing, gardening, painting, and drawing.
+She began Bharatanatyam at the age of seven under
+the guidance of Guru Smt. Sarranyaa Sai Prashanth.
+She has been conferred the titles “Nrithya Sudaroli,”
+“Nrithya Kala Sree” (2024), and “Nrithya Kala Mani”
+(2025).
+She has performed at prestigious temples under her Guru's guidance
+including:
+• Tiruchendur Murgan Temple
+• Kundran Kumaran Murgan Koil
+• Tiruvannamalai Arunachaleswarar
+• Srivilliputhur Andal Temple
+• Tirumala Tirupati Devasthanam
+• Chidambaram Sri Natarajar 
+• Kanchipuram Adi Kamatchi
+• Rathnagiri BalaMurugan Temple
+• Pallikondeswarar Surutapalli
+Puthiya Thalamurai & Puthiya Yugam.
+• Thanjai Periya Koil
+• ISKCON Temple ECR
+• Sirvuvapuri Murugan Temple
+• Vadivudai Amman Temple
+• Marundeeswarar Temple 
+• Rajarajeswari Temple
+• Pandurangan Temple
+• Bhvaneswari Amman Temple
+• Muthumariamman Temple
+She has also performed at Navaratri & Margazhi festivals, “Arulalargal 1000– Book Launch Ceremony” at Kalaivanar Arangam, sabhas like R.R. Sabha
+& Thematic ballet in Mylapore Fine Arts, and appeared on television
+She has participated in Guinness and Limca record events, performed at
+Tamil Nadu Open University, secured Second Prize in a National Online
+Dance Competition conducted by ART OF INDIA, and is pursuing Grade
+VII Bharatanatyam from Annamalai University.
+</p>
+          <button class="read-more-btn" type="button" aria-expanded="false">More</button>
+        </article>
+      </div>
+    </section>
+
+    <section id="details" class="section details">
+      <div class="section-heading reveal fade-in">
+        <h2>Event Details</h2>
+      </div>
+      <div class="details-grid">
+        <div class="detail-card reveal slide-up">
+          <h4>Date</h4>
+          <h1>10 May 2026</h1>
+        </div>
+        <div class="detail-card reveal slide-up">
+          <h4>Time</h4>
+          <h1>04:00 PM</h1>
+        </div>
+        <div class="detail-card reveal slide-up">
+          <h4>Venue</h4>
+          <h1>RASIKA RANJANI SABHA</h1>
+          <p>30/1, SUNDARESWARAR ST, NEAR LADY SIVASWAMY SCHOOL,
+GIRIJA GARDEN, MYLAPORE, CHENNAI, TAMIL NADU 600004 </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- <section id="about" class="section about">
+      <div class="section-heading reveal fade-in">
+        <h2>About Bharatanatyam</h2>
+      </div>
+      <div class="about-box reveal slide-up">
+        <p>
+          Bharatanatyam is one of India’s oldest classical dance traditions,
+          blending rhythm, expression, sculpture-like posture, and sacred narrative.
+          Rooted in temple culture, it transforms movement into worship, where each
+          mudra, glance, and step becomes an offering of Bhakti.
+        </p>
+      </div>
+    </section> -->
+
+    <section id="blessings" class="section blessings">
+      <div class="quote-box reveal fade-in">
+        <p class="quote">
+          "May every step echo devotion, every gesture awaken grace, and every heart
+          leave touched by the divine."
+        </p>
+      </div>
+    </section>
+
+    <!-- <section id="rsvp" class="section rsvp">
+      <div class="section-heading reveal fade-in">
+        <h2>RSVP & Contact</h2>
+      </div>
+      <div class="rsvp-box reveal slide-up">
+        <p>Kindly confirm your presence and be part of this sacred evening.</p>
+        <p><strong>Phone:</strong> +91 XXXXX XXXXX</p>
+        <p><strong>Email:</strong> invitation@example.com</p>
+        <button class="btn-gold">Send Blessings</button>
+      </div>
+    </section> -->
+  </main>
+
+  <footer class="site-footer">
+    <p>With reverence and joy, we await your gracious presence.</p>
+    <div class="footer-lotus" aria-hidden="true">✿</div>
+  </footer>
+
+  <div class="audio-controls" aria-label="Background music controls">
+    <button id="mute-btn" class="audio-btn" type="button">Mute</button>
+  </div>
+
+  <audio id="bg-music" loop autoplay>
+    <!-- Replace this source with your own Bhakti instrumental file -->
+    <source src="assets/music.mp3" type="audio/mpeg" />
+  </audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
